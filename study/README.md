@@ -20,17 +20,17 @@ Pillar docs are written as **quick-refresher engineering crib sheets** (equation
 
 ## Course & Source Progress
 
-### ISAE-SUPAERO — *New Space: Access to Space – Basics*
-- [x] **Module 1:** Introduction *(skipped — course overview only)*
+### ISAE-SUPAERO: *New Space: Access to Space (Basics)*
+- [x] **Module 1:** Introduction *(skipped; course overview only)*
 - [x] **Module 2:** The Launchers → distilled into [flight-mechanics.md](./flight-mechanics.md)
 - [ ] **Module 3:** Rocket Engines Basics
 - [ ] **Module 4:** NewSpace for Space Access
 - [ ] **End-of-Course Synthesis Review**
 
 ### Upcoming Curriculum
-- [ ] **Icarus-S — *Rocket Dynamics (`/dynamics`)* — Part I (Ch 1–7):** `state`, `loop`, `frequency`, `turn` (frames, gimbal lock, quaternions), `vehicle` (CoP/CG, slosh, ascent, wind), `descent`, `propellant`
-- [ ] U-Michigan — *Introduction to Thermodynamics: Transferring Energy from Here to There*
-- [ ] UC Davis — *Materials Science: 10 Things Every Engineer Should Know*
-- [ ] Georgia Tech — *Mechanics of Materials IV: Deflections, Buckling, Combined Loading & Failure Theories*
-- [ ] Georgia Tech — *Machine Design Part I*
-- [ ] **Icarus-S — *Rocket Dynamics (`/dynamics`)* — Part II (Ch 8–12):** `loads`, `fatigue`, `weibull`, `systems`, `diagnostics`
+- [ ] **Icarus-S `Rocket Dynamics` (`/dynamics`), Part I (Ch 1–7):** `state`, `loop`, `frequency`, `turn` (frames, gimbal lock, quaternions), `vehicle` (CoP/CG, slosh, ascent, wind), `descent`, `propellant`
+- [ ] U-Michigan: *Introduction to Thermodynamics: Transferring Energy from Here to There*
+- [ ] UC Davis: *Materials Science: 10 Things Every Engineer Should Know*
+- [ ] Georgia Tech: *Mechanics of Materials IV: Deflections, Buckling, Combined Loading & Failure Theories*
+- [ ] Georgia Tech: *Machine Design Part I*
+- [ ] **Icarus-S `Rocket Dynamics` (`/dynamics`), Part II (Ch 8–12):** `loads`, `fatigue`, `weibull`, `systems`, `diagnostics`

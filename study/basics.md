@@ -23,14 +23,14 @@ Propellant comparison, foundational physical intuitions, and key hardware concep
   $$g(h) = g_0\left(\frac{R_E}{R_E + h}\right)^2$$
   where $g_0 \approx 9.81\text{ m/s}^2$ is surface gravity and $h$ is altitude. At 100 km, $g$ is still **97%** of surface gravity; at ISS (400 km), **89%**.
 - An object rising straight up below orbital speed with engines off simply stops at apogee and **falls straight back**. Astronauts float because orbit is perpetual horizontal free-fall.
-- **Coasting escape vs. powered climb:** Escape velocity $v_{\text{esc}}(r) = \sqrt{2GM/r}$ (~11.2 km/s near Earth's surface) applies **only to unpowered coasting** ($E = \frac{1}{2}mv^2 - GMm/r \ge 0$). A continuously powered vehicle *can* escape at 10 m/s as $r$ grows and $v_{\text{esc}}(r)$ drops — but rockets never do this because hovering/climbing slowly burns $9.81\text{ m/s}$ of **gravity loss** every second.
+- **Coasting escape vs. powered climb:** Escape velocity $v_{\text{esc}}(r) = \sqrt{2GM/r}$ (~11.2 km/s near Earth's surface) applies **only to unpowered coasting** ($E = \frac{1}{2}mv^2 - GMm/r \ge 0$). A continuously powered vehicle *can* escape at 10 m/s as $r$ grows and $v_{\text{esc}}(r)$ drops, but rockets never do this because hovering/climbing slowly burns $9.81\text{ m/s}$ of **gravity loss** every second.
 
 ### Centripetal vs. Centrifugal Framing
-- **Inertial frame:** Only *one* real force acts on an orbiting spacecraft — inward gravity — which *provides* the required inward centripetal acceleration ($mg = m v^2/R$).
+- **Inertial frame:** Only *one* real force acts on an orbiting spacecraft (inward gravity), which *provides* the required inward centripetal acceleration ($mg = m v^2/R$).
 - **Co-orbiting (non-inertial) frame:** Inward gravity balances the fictitious outward **centrifugal** force ($mg = m v^2/R$), producing zero net apparent acceleration inside the cabin.
 
 ### Specific Impulse ($I_{sp}$) & Effective Exhaust Velocity ($v_{eq}$)
-- **"Specific"** in physics/thermo means *per unit amount* (here, per unit Earth **weight** $m_p g_0$). Dividing total impulse ($\text{N}\cdot\text{s}$) by propellant weight ($\text{N}$) cancels Newtons and yields **seconds** — making $I_{sp}$ identical in SI and Imperial units:
+- **"Specific"** in physics/thermo means *per unit amount* (here, per unit Earth **weight** $m_p g_0$). Dividing total impulse ($\text{N}\cdot\text{s}$) by propellant weight ($\text{N}$) cancels Newtons and yields **seconds**, making $I_{sp}$ identical in SI and Imperial units:
   $$I_{sp} = \frac{T\,\Delta t}{m_p\, g_0} = \frac{T}{\dot{m}\, g_0} = \frac{v_{eq}}{g_0} \qquad [\text{s}]$$
   where $T$ = thrust (N), $\Delta t$ = burn time (s), $m_p$ = propellant mass (kg), $\dot{m}$ = mass flow rate (kg/s), $g_0 = 9.80665\text{ m/s}^2$ (fixed conversion constant everywhere in space), and $v_{eq}$ = effective exhaust velocity (m/s).
 - **Intuition:** Seconds that 1 kg (or 1 lb) of propellant can produce thrust equal to its own Earth weight (rocket "mpg").
@@ -44,7 +44,7 @@ where $v_e$ = physical nozzle exit gas speed (m/s), $p_e$ = exit static pressure
 
 - In a choked nozzle, both $p_e$ and $\dot{m}$ scale with chamber pressure $p_c$, so $p_e A_e / \dot{m}$ is independent of throttle.
 - **In vacuum ($p_a = 0$):** $v_{eq}$ and $I_{sp}$ are independent of $\dot{m}$, and Tsiolkovsky is exact.
-- **In atmosphere ($p_a > 0$):** Throttling down lowers $\dot{m}$ while $p_a$ stays fixed, making $-p_a A_e / \dot{m}$ more negative — so **sea-level $I_{sp}$ drops on deep throttle** (and throttling too low causes nozzle flow separation). As a rocket climbs ($p_a \to 0$), $I_{sp}$ rises (e.g., Merlin 1D: 282 s SL → 311 s vac).
+- **In atmosphere ($p_a > 0$):** Throttling down lowers $\dot{m}$ while $p_a$ stays fixed, making $-p_a A_e / \dot{m}$ more negative, so **sea-level $I_{sp}$ drops on deep throttle** (and throttling too low causes nozzle flow separation). As a rocket climbs ($p_a \to 0$), $I_{sp}$ rises (e.g., Merlin 1D: 282 s SL → 311 s vac).
 
 </details>
 
@@ -64,4 +64,4 @@ where $v_e$ = physical nozzle exit gas speed (m/s), $p_e$ = exit static pressure
 - **Slosh baffles:** Perforated rings/ribs welded inside liquid tanks that create local turbulence to raise propellant slosh damping ratio $\zeta$ from ~0.5–1% up to ~3–10%+, preventing resonant coupling with GNC. *(Omitted on Falcon 1 Flight 2 Stage 2 to save mass → resonant slosh roll → mission loss.)*
 - **POGO oscillation & accumulators:** Closed-loop longitudinal (~5–20 Hz) instability where axial structural flex → feedline pressure oscillation → thrust pulsing → amplified axial flex. Triggered by normal broadband combustion noise once draining propellant shifts the structural pole into positive feedback (right-half plane). Fixed with a gas-filled **POGO suppressor (accumulator)** acting as a hydraulic low-pass filter on the feedline.
 - **Load-and-Go vs. boiling-point fueling:** Boiling-point LOX (90 K) stays thermally pinned while venting/topping off, allowing rockets to sit fueled for hours before crew boards. Subcooled LOX (66 K) immediately warms and loses density in uninsulated tanks, requiring **~35-min load-and-go** fueling right before liftoff (with narrow ~15–30 min hold limits and crew boarding before fueling).
-- **Header tanks:** Small, thermally shielded secondary tanks (e.g., in Starship's nose cone and nested in the main tank) that keep landing propellant cold, dense, and settled during 7.8 km/s orbital reentry — preventing boil-off and gas ingestion on landing-burn restart (while doubling as forward CG ballast).
+- **Header tanks:** Small, thermally shielded secondary tanks (e.g., in Starship's nose cone and nested in the main tank) that keep landing propellant cold, dense, and settled during 7.8 km/s orbital reentry, preventing boil-off and gas ingestion on landing-burn restart (while doubling as forward CG ballast).
