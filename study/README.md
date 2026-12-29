@@ -4,8 +4,12 @@ Conceptual engineering notes covering launch vehicle flight mechanics, propulsio
 
 ## Handbook Pillars
 
+Pillar docs are written as **quick-refresher engineering crib sheets** (equations with variable keys, comparison tables, 1-line bullets, and collapsible `<details>` blocks for optional derivations/case studies). Acronyms live in [glossary.md](./glossary.md), and cross-domain intuitions & hardware concepts live in [basics.md](./basics.md).
+
 | File | Scope | Status |
 |---|---|---|
+| [glossary.md](./glossary.md) | Alphabetical lookup of aerospace/rocketry acronyms and terms | Active |
+| [basics.md](./basics.md) | Propellant families, foundational intuitions ($I_{sp}$, gravity/escape, slosh, POGO, header tanks) | Active |
 | [flight-mechanics.md](./flight-mechanics.md) | Orbital mechanics, $\Delta v$, Tsiolkovsky, staging, structural/GNC coupling, launch sites | Active |
 | `propulsion-thermal.md` | Rocket engine cycles, thermodynamics, nozzles, cooling, propellants | Planned |
 | `structures-materials.md` | Buckling, fatigue, Miner's rule, fracture ($K_{Ic}$), alloys, cryo, COPVs, TPS | Planned |
